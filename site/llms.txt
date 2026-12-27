@@ -1,0 +1,11 @@
+# NovyOndrej
+
+> Veřejný rozvrh živého vysílání Ondřeje. Stránka je primárně česky a nabízí přepnutí do angličtiny.
+
+## Hlavní stránka
+
+- [Rozvrh vysílání Ondřeje](https://program.mojenutri.cz/): nadcházející a právě živé streamy, přímé odkazy na kanály Kick, Twitch, YouTube a Facebook, kopírování detailů streamu a historie proběhlých vysílání.
+
+## Související odkaz
+
+- [PHARMA](https://waapno.siphcf.eu/pharma/): pořad, při kterém tento projekt vznikl.
